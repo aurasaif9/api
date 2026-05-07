@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/wingo/30s.py",
+      "use": "@vercel/python"
+    },
+    {
+      "src": "api/wingo/1m.py",
+      "use": "@vercel/python"
+    },
+    {
+      "src": "api/wingo/3m.py",
+      "use": "@vercel/python"
+    },
+    {
+      "src": "api/wingo/5m.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/wingo/30s",
+      "dest": "/api/wingo/30s.py"
+    },
+    {
+      "src": "/api/wingo/1m",
+      "dest": "/api/wingo/1m.py"
+    },
+    {
+      "src": "/api/wingo/3m",
+      "dest": "/api/wingo/3m.py"
+    },
+    {
+      "src": "/api/wingo/5m",
+      "dest": "/api/wingo/5m.py"
+    }
+  ]
+}
